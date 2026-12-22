@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 44" width="320" height="44">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d27a"/><stop offset=".45" stop-color="#f2c25a"/><stop offset=".55" stop-color="#e9a93a"/><stop offset="1" stop-color="#d9962a"/></linearGradient>
+<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8e4ee"/><stop offset=".5" stop-color="#a9a2b8"/><stop offset="1" stop-color="#d6d1de"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d9b5"/><stop offset="1" stop-color="#d9b88c"/></linearGradient>
+<filter id="s" x="-5%" y="-30%" width="110%" height="170%"><feDropShadow dx="2" dy="4" stdDeviation="2.5" flood-color="#2a1a4f" flood-opacity=".28"/></filter>
+</defs>
+<g filter="url(#s)">
+<path d="M54 8 L262 8 L262 34 L54 34 Z" fill="url(#b)"/>
+<path d="M54 8 L262 8" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+<path d="M54 21 L262 21" stroke="#c8861f" stroke-opacity=".35" stroke-width="1"/>
+<path d="M54 8 L12 21 L54 34 Z" fill="url(#w)"/>
+<path d="M24 17.4 L4 21 L24 24.6 Z" fill="#2a1a4f"/>
+<path d="M262 6 L284 6 L284 36 L262 36 Z" fill="url(#m)"/>
+<path d="M268 6 V36 M276 6 V36" stroke="#8a83a0" stroke-width="1.2"/>
+<path d="M284 6 L306 6 Q314 6 314 14 L314 28 Q314 36 306 36 L284 36 Z" fill="#e58fb8"/>
+<text x="150" y="25.5" font-family="Georgia,serif" font-size="9" fill="#3a1f7a" fill-opacity=".55" letter-spacing="2" text-anchor="middle">HB · YAEL</text>
+</g>
+</svg>
