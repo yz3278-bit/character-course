@@ -945,10 +945,25 @@ body{background:var(--paper) url(images/hand/grain.webp)}
   if(chatWrap&&!RM){
     var chats=chatWrap.querySelectorAll('.chat');
     chats.forEach(function(c){c.style.minHeight=c.offsetHeight+'px';c.querySelectorAll('.bubble').forEach(function(b){b.classList.add('hide')});});
-    function play(c,done){var bs=[].slice.call(c.querySelectorAll('.bubble'));(function next(){var b=bs.shift();if(!b){done&&done();return;}
-      var ty=document.createElement('div');ty.className='bubble typing';ty.setAttribute('aria-hidden','true');ty.innerHTML='<span></span><span></span><span></span>';
-      c.insertBefore(ty,b);setTimeout(function(){ty.remove();b.classList.remove('hide');b.classList.add('pop');setTimeout(next,220);},380);})();}
-    var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();play(chats[0],function(){if(chats[1])play(chats[1])});}},{threshold:.35});
+    // Time-based sequence: every step has a due time, and each frame (and each scroll/touch)
+    // applies whatever is due. If timers are paused (in-app browsers, iOS while scrolling),
+    // the next frame catches up, so the typing dots can never get stuck.
+    var steps=[],t0=0,started=false,doneAll=false,T=0;
+    [].forEach.call(chats,function(c){[].forEach.call(c.querySelectorAll('.bubble'),function(b){
+      var ty=document.createElement('div');ty.className='bubble typing hide';ty.setAttribute('aria-hidden','true');ty.innerHTML='<span></span><span></span><span></span>';
+      c.insertBefore(ty,b);
+      steps.push({t:T,f:function(){ty.classList.remove('hide')}});
+      steps.push({t:T+420,f:function(){ty.remove();b.classList.remove('hide');b.classList.add('pop')}});
+      T+=650;});});
+    function tick(){if(!started||doneAll)return;var now=performance.now()-t0;
+      while(steps.length&&steps[0].t<=now){steps.shift().f()}
+      if(!steps.length){doneAll=true;return;}requestAnimationFrame(tick);}
+    function finish(){steps.forEach(function(st){st.f()});steps=[];doneAll=true;}
+    function start(){if(started)return;started=true;t0=performance.now();tick();
+      addEventListener('scroll',tick,{passive:true});addEventListener('touchmove',tick,{passive:true});
+      setTimeout(finish,T+2500);}
+    addEventListener('pageshow',function(e){if(e.persisted)finish()});
+    var cio=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){cio.disconnect();start();}},{threshold:0,rootMargin:'0px 0px -25% 0px'});
     cio.observe(chatWrap);
   }
 
