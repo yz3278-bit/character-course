@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קורס ציור דמויות בזום | יעל זלפה | רשימת המתנה</title>
+<meta name="description" content="מספיק לנחש. 10 שיעורים חיים בזום לבנים ולבנות 14–20: פרופורציות, זוויות פנים, שיער, גוף, אור וצל וצבע. המחיר נחשף קודם בקבוצת ההמתנה.">
+<meta property="og:title" content="קורס ציור דמויות בזום | יעל זלפה">
+<meta property="og:description" content="מספיק לנחש. 10 שיעורים חיים בזום, ותהליך קבוע לכל דמות. נכנסים לקבוצת ההמתנה ושומעים ראשונים.">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="preload" as="image" href="images/hero.jpg">
+<link rel="preload" as="image" href="images/t-kurs.webp">
+<link rel="preload" as="image" href="images/t-tziur.webp">
+<link rel="preload" as="image" href="images/t-dmuyot.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#2a1a4f; --deep:#3a1f7a; --violet:#6a3fc8; --lavender:#b79cf0; --lilac:#e9dffa;
+  --gold:#f2c25a; --gold-2:#e9a93a; --rose:#e58fb8; --paper:#f7f1e6; --paper-2:#efe6d4;
+  --ink:#2a1a4f; --ink-2:#5d5475; --rule:#ddd2bd;
+  --display:"Secular One",Assistant,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Assistant,system-ui,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);padding-bottom:80px}
+img{max-width:100%;display:block;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+a{color:var(--deep)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+section{padding:88px 0;position:relative}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.need{outline:2px dashed #c0392b;outline-offset:3px;background:#fff1ef;color:#8a1c12;padding:2px 6px}
+.skip{position:absolute;right:-9999px}.skip:focus{right:12px;top:12px;background:#fff;padding:10px;z-index:99}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+
+/* ---------- buttons: sticker style, matches the ransom letters ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:0 30px;
+  background:var(--gold);color:var(--plum);border:2.5px solid var(--plum);border-radius:12px;
+  font-family:var(--display);font-size:21px;text-decoration:none;cursor:pointer;
+  box-shadow:5px 5px 0 var(--plum);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--plum)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--plum)}
+.btn-xl{min-height:72px;font-size:24px;padding:0 40px}
+.micro{font-size:15px;color:var(--ink-2);margin-top:16px}
+.on-dark .micro{color:#d9ccf6}
+
+/* ---------- header ---------- */
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1140px;margin:0 auto;padding:16px 22px}
+.logo{font-family:var(--display);font-size:22px;color:var(--plum);text-decoration:none}
+.bsd{font-size:14px;color:var(--ink-2)}
+
+/* ---------- hero ---------- */
+.hero{padding:20px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-grid>*{min-width:0}
+.title{margin:0 0 22px;display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.title .w1{width:min(300px,62%);transform:rotate(-2deg)}
+.title .w2{width:min(270px,56%);transform:rotate(1.5deg);margin:-10px 40px 0 0}
+.title .w3{width:min(410px,84%);transform:rotate(-1deg);margin-top:-8px}
+.lead{font-family:var(--display);font-size:clamp(24px,2.6vw,32px);line-height:1.25;margin:0 0 14px}
+.lead mark{white-space:nowrap;background:linear-gradient(transparent 58%,var(--gold) 58%,var(--gold) 92%,transparent 92%);color:inherit;padding:0 2px}
+.hero .desc{color:var(--ink-2);font-size:19px;max-width:32em}
+.cta-row{margin-top:30px}
+
+.photo{position:relative;background:#fff;padding:12px 12px 14px;box-shadow:0 18px 40px -22px rgba(42,26,79,.55);transform:rotate(1.8deg)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%}
+.photo figcaption{font-size:14px;color:var(--ink-2);padding-top:8px;text-align:center}
+.tape{position:absolute;width:110px;height:30px;background:rgba(242,194,90,.75);top:-14px;right:34%;transform:rotate(-4deg);
+  box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.tape.b{background:rgba(183,156,240,.7);top:auto;bottom:-12px;right:auto;left:18px;transform:rotate(6deg);width:90px}
+
+/* ---------- facts ---------- */
+.facts{border-block:2px solid var(--plum);background:var(--paper-2)}
+.facts ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{padding:22px 18px;border-inline-start:1px solid var(--rule);text-align:center}
+.facts li:first-child{border-inline-start:0}
+.facts b{display:block;font-family:var(--display);font-size:28px;font-weight:400;line-height:1.1}
+.facts span{font-size:15px;color:var(--ink-2)}
+
+/* ---------- stuck selector ---------- */
+.stuck{background:var(--lilac)}
+.stuck-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.stuck-grid>*{min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.chip{font:inherit;font-size:17px;font-weight:700;color:var(--plum);background:#fff;border:2px solid var(--plum);border-radius:10px;
+  padding:12px 16px;cursor:pointer;min-height:48px;text-align:right;box-shadow:3px 3px 0 var(--lavender);transition:transform .1s,box-shadow .1s,background .15s}
+.chip:hover{transform:translate(-1px,-1px)}
+.chip[aria-pressed="true"]{background:var(--plum);color:#fff;box-shadow:3px 3px 0 var(--gold)}
+.answer{background:#fff;border:2px solid var(--plum);border-radius:14px;padding:28px;min-height:220px;position:relative}
+.answer .lesson-tag{display:inline-block;font-family:var(--display);background:var(--gold);border:2px solid var(--plum);border-radius:8px;padding:2px 12px;margin:0 0 12px 8px;font-size:17px}
+.answer h3{margin-bottom:8px}
+.answer p{color:var(--ink-2);margin:0 0 14px}
+.answer a{font-weight:700}
+.answer .hint{color:var(--ink-2)}
+
+/* ---------- syllabus ---------- */
+.syllabus{background-color:var(--paper);
+  background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);
+  background-size:28px 28px;background-position:center top}
+.sec-title{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.sec-title img{width:min(300px,60%);transform:rotate(-1.5deg)}
+.syl-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start;margin-top:22px}
+.syl-grid>*{min-width:0}
+.lessons{list-style:none;margin:0;padding:0;background:#fffdf8;border:2px solid var(--plum);border-radius:14px}
+.lesson{display:grid;grid-template-columns:64px 1fr;gap:6px;padding:18px 22px;border-top:1px solid var(--rule);scroll-margin-top:90px;transition:background .3s}
+.lesson:first-child{border-top:0}
+.lesson .n{font-family:var(--display);font-size:34px;line-height:1;color:var(--violet)}
+.lesson h3{font-size:21px;margin:2px 0 4px;display:inline;background-size:0 100%;background-repeat:no-repeat;
+  background-image:linear-gradient(transparent 55%,var(--gold) 55%,var(--gold) 90%,transparent 90%);transition:background-size .5s ease}
+.lesson p{margin:6px 0 0;color:var(--ink-2);font-size:17px}
+.lesson.hit{background:#fff8e6}
+.lesson.hit h3{background-size:100% 100%}
+.syl-side{position:sticky;top:24px}
+.syl-side .photo{transform:rotate(-2deg)}
+.syl-side .photo img{aspect-ratio:auto}
+.syl-note{font-size:15px;color:var(--ink-2);margin-top:14px}
+
+/* ---------- testimonials ---------- */
+.voices{background:var(--paper-2)}
+.chat-wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px;align-items:start}
+.chat-wrap>*{min-width:0}
+.chat{background:#efe7ff;border:2px solid var(--plum);border-radius:16px;padding:22px 20px;display:flex;flex-direction:column;gap:8px}
+.chat:nth-child(2){transform:rotate(1deg);margin-top:30px}
+.chat:nth-child(1){transform:rotate(-.8deg)}
+.bubble{align-self:flex-start;background:#fff;border-radius:4px 14px 14px 14px;padding:8px 14px 6px;max-width:92%;font-size:17px;line-height:1.45;box-shadow:0 1px 1px rgba(42,26,79,.12)}
+.bubble time{display:block;font-size:12px;color:#8a83a0;text-align:left;margin-top:2px}
+.voices .src{font-size:14px;color:var(--ink-2);margin-top:18px}
+
+/* ---------- fit ---------- */
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.fit-grid>*{min-width:0}
+.fit ul{list-style:none;padding:0;margin:0}
+.fit li{padding:12px 36px 12px 0;border-bottom:1px dashed var(--rule);position:relative}
+.fit li::before{position:absolute;right:0;top:9px;font-family:var(--display);font-size:22px}
+.yes li::before{content:"✓";color:var(--violet)}
+.no li::before{content:"✕";color:var(--rose);font-size:19px}
+
+/* ---------- about ---------- */
+.about{background:var(--lilac)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-grid>*{min-width:0}
+.about .photo{transform:rotate(-1.5deg)}
+.about .photo img{aspect-ratio:3/2}
+.sign{font-family:var(--display);font-size:22px;color:var(--violet)}
+
+/* ---------- offer ---------- */
+.offer{background:var(--deep);color:#fff}
+.offer h2{color:#fff}
+.offer-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.offer-grid>*{min-width:0}
+.perks{list-style:none;margin:18px 0 0;padding:0;counter-reset:p}
+.perks li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:8px;padding:16px 0;border-top:1px solid rgba(255,255,255,.2)}
+.perks li::before{content:counter(p);font-family:var(--display);font-size:30px;color:var(--gold);line-height:1}
+.perks b{font-size:20px;display:block}
+.perks span{color:#d9ccf6}
+.date-card{background:var(--paper);color:var(--plum);border:2.5px solid var(--plum);border-radius:16px;padding:30px;text-align:center;box-shadow:8px 8px 0 var(--gold);transform:rotate(-1.2deg)}
+.date-card .d{font-family:var(--display);font-size:64px;line-height:1;margin:6px 0 8px}
+.date-card p{color:var(--ink-2);margin:0 0 22px}
+.date-card .micro{color:var(--ink-2)}
+
+/* ---------- faq ---------- */
+.faq details{border-bottom:2px solid var(--plum);padding:4px 0}
+.faq details:first-of-type{border-top:2px solid var(--plum)}
+.faq summary{cursor:pointer;font-family:var(--display);font-size:21px;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:34px;height:34px;border:2px solid var(--plum);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:Assistant;font-weight:800}
+.faq details[open] summary::after{content:"−";background:var(--gold)}
+.faq details p{margin:0 0 20px;color:var(--ink-2);max-width:42em}
+
+/* ---------- final ---------- */
+.final{background:var(--plum);color:#fff;text-align:center}
+.final h2{color:#fff;display:flex;flex-direction:column;align-items:center;gap:18px}
+.final h2 img{width:min(460px,86%);transform:rotate(-1.5deg)}
+.final .btn{box-shadow:5px 5px 0 var(--lavender)}.final .btn:active{box-shadow:2px 2px 0 var(--lavender)}
+.final .sub{font-size:20px;color:#d9ccf6;max-width:30em;margin:0 auto}
+footer{text-align:center;padding:30px 20px;font-size:15px;color:var(--ink-2)}
+
+/* ---------- sticky / whatsapp / popup ---------- */
+.sticky{position:fixed;inset-inline:0;bottom:0;background:var(--paper);border-top:2px solid var(--plum);padding:10px 16px;display:flex;justify-content:center;
+  transform:translateY(110%);transition:transform .25s;z-index:40}
+.sticky.show{transform:none}
+.sticky .btn{width:100%;max-width:520px;min-height:52px;font-size:19px;box-shadow:3px 3px 0 var(--plum)}
+.wa{position:fixed;left:18px;bottom:88px;width:54px;height:54px;border-radius:50%;background:#25d366;border:2px solid var(--plum);display:flex;align-items:center;justify-content:center;
+  box-shadow:3px 3px 0 var(--plum);z-index:41;opacity:0;pointer-events:none;transition:opacity .2s}
+body.scrolled .wa{opacity:1;pointer-events:auto}
+.wa svg{width:28px;height:28px;fill:#fff}
+.pop{position:fixed;inset:0;background:rgba(42,26,79,.55);display:none;align-items:center;justify-content:center;z-index:60;padding:20px}
+.pop.open{display:flex}
+.pop-box{background:var(--paper);border:2.5px solid var(--plum);border-radius:16px;box-shadow:8px 8px 0 var(--gold);max-width:440px;width:100%;padding:34px 28px 24px;position:relative;text-align:center}
+.pop-x{position:absolute;top:8px;left:10px;width:44px;height:44px;border:0;background:none;font-size:28px;cursor:pointer;color:var(--ink-2)}
+.pop-no{display:block;margin:12px auto 0;background:none;border:0;color:var(--ink-2);text-decoration:underline;cursor:pointer;font:inherit;font-size:16px;min-height:44px}
+
+/* ---------- pain: "מכירים את זה?" ---------- */
+.pain{background:var(--paper)}
+.pain .sec-title img{width:min(330px,62%)}
+.thoughts{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.thought{position:relative;background:#fffdf8;border:2px solid var(--plum);border-radius:4px 16px 16px 16px;padding:22px 22px 20px;
+  font-size:19px;font-weight:700;line-height:1.45;box-shadow:4px 4px 0 var(--lavender)}
+.thought:nth-child(odd){transform:rotate(-1.2deg)}
+.thought:nth-child(even){transform:rotate(1deg);margin-top:14px}
+.thought:nth-child(3n){box-shadow:4px 4px 0 var(--gold)}
+.pain-text{max-width:40em;margin-top:44px;font-size:19px}
+.pain-text p:last-child{font-weight:700}
+.pain-text mark{background:linear-gradient(transparent 58%,var(--gold) 58%,var(--gold) 92%,transparent 92%);color:inherit;padding:0 2px}
+
+/* ---------- proof: student work ---------- */
+.proof{background:var(--paper)}
+.proof-grid{display:grid;grid-template-columns:1fr .85fr;gap:60px;align-items:center}
+.proof-grid>*{min-width:0}
+.proof .sec-title img{width:min(240px,46%)}
+.said{font-size:19px;color:var(--ink-2);margin:18px 0 10px}
+.quote-big{position:relative;background:#fff;border:2.5px solid var(--plum);border-radius:4px 20px 20px 20px;padding:24px 26px;
+  font-family:var(--display);font-size:clamp(24px,2.6vw,32px);line-height:1.25;box-shadow:6px 6px 0 var(--gold);transform:rotate(-1deg);margin:0 0 26px}
+.today{font-size:20px;font-weight:700;margin:0 0 26px}
+.finish-quotes{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 0;padding:0;list-style:none}
+.finish-quotes li{background:var(--lilac);border:2px solid var(--plum);border-radius:999px;padding:8px 18px;font-weight:700;font-size:17px}
+.finish-quotes li:nth-child(2){transform:rotate(1.5deg)}
+.proof .photo{transform:rotate(2.2deg)}
+.proof .photo img{aspect-ratio:auto}
+
+/* ---------- what you get ---------- */
+.get{background:var(--paper-2)}
+.get .sec-title img{width:min(300px,58%)}
+.get-grid{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{position:relative;background:#fffdf8;border:2px solid var(--plum);border-inline-start-width:10px;border-radius:14px;padding:22px 22px 20px}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{margin:0;color:var(--ink-2);font-size:17px}
+.card.c1{border-inline-start-color:var(--violet)}
+.card.c2{border-inline-start-color:var(--rose)}
+.card.c3{border-inline-start-color:var(--lavender)}
+.card.c4{border-inline-start-color:var(--deep)}
+.card.bonus{border-inline-start-color:var(--gold);background:#fff8e6}
+.badge{position:absolute;top:-14px;left:16px;background:var(--gold);border:2px solid var(--plum);border-radius:8px;padding:0 12px;
+  font-family:var(--display);font-size:16px;transform:rotate(-4deg)}
+
+/* ---------- stance ---------- */
+.stance{background:var(--plum);color:#fff}
+.stance h2{color:#fff}
+.stance .intro{font-size:20px;color:#d9ccf6;max-width:36em}
+.stance-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
+.stance-grid>*{min-width:0}
+.scard{border-radius:16px;padding:28px 26px}
+.scard h3{font-size:24px;margin-bottom:10px}
+.scard ul{margin:0 0 16px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.scard li{border-radius:8px;padding:4px 12px;font-weight:700;font-size:17px}
+.scard p{margin:0;font-size:17px}
+.scard.keep{background:var(--paper);color:var(--plum);border:2.5px solid var(--gold);box-shadow:6px 6px 0 var(--gold);transform:rotate(-.8deg)}
+.scard.keep li{background:var(--gold);border:2px solid var(--plum)}
+.scard.keep p{color:var(--ink-2)}
+.scard.drop{background:#3a2a63;border:2px dashed var(--lavender);transform:rotate(.8deg)}
+.scard.drop li{border:2px solid var(--lavender);color:#e9dffa;text-decoration:line-through;text-decoration-color:var(--gold);text-decoration-thickness:3px}
+.scard.drop p{color:#d9ccf6}
+.stance .punch{font-family:var(--display);font-size:clamp(24px,3vw,34px);color:var(--gold);text-align:center;margin:44px auto 0;max-width:22em;line-height:1.3}
+
+/* ---------- fit: personas ---------- */
+.personas{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.persona{background:#fffdf8;border:2px solid var(--plum);border-radius:14px;padding:22px;box-shadow:4px 4px 0 var(--lavender)}
+.persona h3{font-size:22px;margin-bottom:6px}
+.persona p{margin:0;color:var(--ink-2);font-size:17px}
+.talent{margin:40px auto 0;max-width:780px;background:var(--gold);border:2.5px solid var(--plum);border-radius:16px;padding:28px 30px;
+  box-shadow:6px 6px 0 var(--plum);transform:rotate(-.8deg);font-size:20px}
+.talent p{margin:0 0 12px}.talent p:last-child{margin:0}
+.talent strong{font-family:var(--display);font-weight:400;font-size:24px;display:block;line-height:1.3;margin-bottom:6px}
+.fit-foot{margin-top:30px;color:var(--ink-2);font-size:16px;text-align:center}
+
+/* ---------- date-card stamp ---------- */
+.date-card{position:relative}
+.stamp{position:absolute;top:-30px;left:-22px;width:104px;height:104px;border-radius:50%;background:var(--gold);border:2.5px solid var(--plum);
+  display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-size:15px;line-height:1.15;
+  transform:rotate(-12deg);box-shadow:3px 3px 0 var(--plum);padding:8px}
+
+@media (max-width:1000px){
+  .thoughts,.get-grid,.personas{grid-template-columns:1fr 1fr}
+}
+@media (max-width:880px){
+  .proof-grid,.stance-grid{grid-template-columns:1fr;gap:30px}
+  .proof .photo{max-width:420px;margin:0 auto}
+  .thought:nth-child(even){margin-top:0}
+  .stamp{width:84px;height:84px;font-size:13px;top:-24px;left:-8px}
+  .talent{padding:22px 20px;font-size:18px}
+  .talent strong{font-size:21px}
+}
+@media (max-width:600px){
+  .thoughts,.get-grid,.personas{grid-template-columns:1fr;gap:16px}
+  .thought{font-size:18px}
+  .thought:nth-child(odd){transform:rotate(-.6deg)}
+  .thought:nth-child(even){transform:rotate(.6deg)}
+  .pain-text{font-size:18px}
+}
+
+/* ---------- reveal ---------- */
+
+@media (max-width:880px){
+  section{padding:60px 0}
+  .hero{padding:0 0 52px}
+  .hero-grid,.stuck-grid,.syl-grid,.chat-wrap,.fit-grid,.about-grid,.offer-grid{grid-template-columns:1fr;gap:30px}
+  .hero-grid{gap:18px}
+  .hero .photo{order:-1;transform:rotate(1deg);max-width:440px;margin:6px auto 0;padding:8px}
+  .hero .photo img{aspect-ratio:2/1;object-position:center 18%}
+  .hero .photo figcaption{display:none}
+  .title{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-bottom:12px}
+  .title .w1{width:30%}.title .w2{width:27%;margin:0}.title .w3{width:40%;margin:0}
+  .lead{font-size:23px;margin-bottom:8px}
+  .hero .desc{font-size:16px;line-height:1.5;margin-bottom:0}
+  .hero .cta-row{margin-top:18px}
+  .btn{width:100%;padding:0 14px}
+  .btn-xl{min-height:64px;font-size:21px}
+  .facts ul{grid-template-columns:1fr 1fr}
+  .facts li:nth-child(3){border-inline-start:0}
+  .facts li:nth-child(n+3){border-top:1px solid var(--rule)}
+  .syl-side{position:static;order:-1}
+  .lesson{grid-template-columns:48px 1fr;padding:16px}
+  .lesson .n{font-size:28px}
+  .chat:nth-child(2){margin-top:0}
+  .date-card{padding:24px 16px}
+  .date-card .d{font-size:52px}
+  .date-card .btn-xl{font-size:19px}
+  .wa{bottom:80px;width:48px;height:48px;left:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+/* ================= MOTION LAYER ================= */
+:root{--ease-out:cubic-bezier(.22,1,.36,1);--ease-pop:cubic-bezier(.34,1.56,.64,1)}
+.photo{transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out)}
+
+/* reveal uses the independent `translate` property so each element keeps its own rotate() */
+.rv{opacity:0;translate:0 32px;transition:opacity .8s var(--ease-out),translate .8s var(--ease-out),transform .25s var(--ease-out),box-shadow .25s}
+.rv.in{opacity:1;translate:0 0}
+
+/* scroll progress */
+.progress{position:fixed;top:0;inset-inline:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:right;z-index:70;pointer-events:none}
+
+/* hero entrance */
+@keyframes slap{from{opacity:0;scale:1.25;rotate:6deg}to{opacity:1;scale:1;rotate:0deg}}
+@keyframes float{50%{translate:0 -5px}}
+@keyframes fadeUp{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes draw{to{background-size:100% 100%}}
+@keyframes drop{from{opacity:0;translate:0 -20px;rotate:5deg}to{opacity:1;translate:0 0;rotate:0deg}}
+@keyframes tape{from{scale:0 1}to{scale:1 1}}
+.title .w1{animation:slap .42s var(--ease-pop) .1s both,float 2.2s ease-in-out .7s 2}
+.title .w2{animation:slap .42s var(--ease-pop) .25s both,float 2.2s ease-in-out 1s 2}
+.title .w3{animation:slap .42s var(--ease-pop) .4s both,float 2.2s ease-in-out 1.3s 2}
+.hero .lead{animation:fadeUp .6s var(--ease-out) .65s both}
+.hero .lead mark{background-size:0 100%;background-repeat:no-repeat;background-position:right;animation:draw .7s var(--ease-out) 1s forwards}
+.hero .desc,.hero .cta-row{animation:fadeUp .6s var(--ease-out) .8s both}
+.hero .photo{animation:drop .7s var(--ease-out) .2s both}
+.hero .tape{transform-origin:right;animation:tape .3s var(--ease-out) .85s both}
+
+/* final ransom: slap when revealed, then a short float */
+.final h2.in img{animation:slap .42s var(--ease-pop) both,float 2.2s ease-in-out .5s 2}
+
+/* ransom hover wiggle (sticker) */
+@keyframes wig{0%{rotate:0deg;scale:1}25%{rotate:-4deg;scale:1.05}55%{rotate:3deg;scale:1.05}80%{rotate:-1.5deg;scale:1.02}100%{rotate:0deg;scale:1}}
+.ransom{transform-origin:center bottom}
+.ransom.settled{animation:none}
+.ransom.wig{animation:wig .55s var(--ease-out)}
+
+/* CTA arrow */
+.btn .arr{display:inline-block;margin-inline-start:10px;transition:translate .2s var(--ease-out)}
+.btn:hover .arr{translate:-4px 0}
+
+/* chips */
+.chip{transition:transform .1s,box-shadow .1s,background .15s,rotate .2s var(--ease-out)}
+.chip[aria-pressed="true"]{rotate:0deg!important}
+@keyframes pulse{0%,100%{box-shadow:3px 3px 0 var(--lavender)}50%{box-shadow:3px 3px 0 var(--lavender),0 0 0 8px rgba(242,194,90,.55)}}
+.chip.pulse{animation:pulse .9s ease-in-out 1}
+.answer{transition:opacity .15s}
+.answer.out{opacity:0}
+@keyframes slideIn{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+.answer.swap{animation:slideIn .3s var(--ease-out)}
+@keyframes stamp{from{opacity:0;scale:1.4}to{opacity:1;scale:1}}
+.answer .lesson-tag{animation:stamp .3s var(--ease-pop) both}
+.answer .go{display:inline-block;margin-inline-start:18px}
+
+/* syllabus pencil line */
+.lessons{position:relative}
+.pencil{position:absolute;top:0;bottom:0;right:-14px;width:2px;pointer-events:none}
+.pencil b{position:absolute;inset:0;background:var(--plum);transform:scaleY(0);transform-origin:top}
+.pencil i{position:absolute;right:-5px;top:0;width:12px;height:12px;border-radius:50%;background:var(--gold);border:2px solid var(--plum)}
+@keyframes popn{from{scale:1.15}to{scale:1}}
+.lesson .n{justify-self:start;align-self:start;transition:background .2s,color .2s}
+.lesson.done .n{background:var(--gold);color:var(--plum);border:2px solid var(--plum);border-radius:6px;padding:0 6px;animation:popn .25s var(--ease-pop)}
+@media (hover:hover){.lesson:hover{background:#fff8e6}.lesson .n{transition:translate .2s,background .2s}.lesson:hover .n{translate:-4px 0}}
+
+/* chat typing */
+.bubble.typing{display:flex;gap:4px;padding:12px 14px}
+.bubble.typing span{width:7px;height:7px;border-radius:50%;background:#8a83a0;animation:dot 1s infinite}
+.bubble.typing span:nth-child(2){animation-delay:.15s}.bubble.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{translate:0 0}30%{translate:0 -4px}}
+.bubble.hide{display:none}
+@keyframes bubble{from{opacity:0;scale:.92;translate:0 8px}to{opacity:1;scale:1;translate:0 0}}
+.bubble.pop{transform-origin:top right;animation:bubble .3s var(--ease-out)}
+.after-voices{text-align:center;margin-top:34px}
+.after-voices p{font-family:var(--display);font-size:24px;margin:0 0 14px}
+
+/* polaroid hover */
+@media (hover:hover){.photo:hover{transform:translateY(-6px) rotate(0deg);box-shadow:0 26px 50px -22px rgba(42,26,79,.6)}}
+
+/* date flip */
+.date-card .d{perspective:600px}
+.tile{display:inline-block}
+@keyframes flip{from{opacity:.2;transform:rotateX(-90deg)}to{opacity:1;transform:rotateX(0)}}
+.date-card.in .tile{animation:flip .5s var(--ease-out) both;animation-delay:calc(var(--i) * 120ms + .25s)}
+
+/* stance: gold strike draws over the "drop" items */
+.scard.drop li{position:relative;text-decoration:none}
+.scard.drop li::after{content:"";position:absolute;inset-inline:8px;top:50%;height:3px;margin-top:-1px;background:var(--gold);scale:0 1;transform-origin:right;transition:scale .45s var(--ease-out)}
+.scard.drop.in li::after{scale:1 1}
+.scard.drop.in li:nth-child(1)::after{transition-delay:.5s}.scard.drop.in li:nth-child(2)::after{transition-delay:.65s}
+.scard.drop.in li:nth-child(3)::after{transition-delay:.8s}.scard.drop.in li:nth-child(4)::after{transition-delay:.95s}
+
+/* FAQ smooth accordion */
+.faq .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s var(--ease-out)}
+.faq .ans>div{overflow:hidden}
+.faq details.show .ans{grid-template-rows:1fr}
+.faq summary::after{transition:rotate .2s}
+.faq details.show summary::after{rotate:180deg}
+
+/* torn paper edges */
+.torn{position:absolute;top:-21px;left:0;width:100%;height:22px;display:block}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;translate:0 0}
+  .progress{display:none}
+  .hero .lead mark{background-size:100% 100%}
+  .scard.drop li::after{scale:1 1}
+  .pencil{display:none}
+}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header class="top">
+  <span class="logo">יעל זלפה</span>
+  <span class="bsd">בס״ד</span>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="title">
+        <img class="w1" src="images/t-kurs.webp" alt="קורס" width="900" height="406">
+        <img class="w2" src="images/t-tziur.webp" alt="ציור" width="900" height="399">
+        <img class="w3" src="images/t-dmuyot.webp" alt="דמויות" width="900" height="283">
+        <span class="sr">בזום, עם יעל זלפה</span>
+      </h1>
+      <p class="lead">מספיק לנחש. מתחילים לבנות דמויות <mark>בביטחון.</mark></p>
+      <p class="desc">אוהבים לצייר דמויות, אבל כל ציור חדש מתחיל בניחוש? 10 שיעורים בזום: פרופורציות, זוויות פנים, שיער, גוף, אור וצל וצבע. ובסוף יש לכם תהליך מסודר שמלווה אתכם בכל דמות מחדש, הרבה אחרי שהקורס נגמר.</p>
+      <div class="cta-row">
+        <a class="btn btn-xl" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer">שמרו לי מקום ברשימה</a>
+        <div class="micro">חינם · בלי התחייבות · המחיר נחשף קודם בקבוצה</div>
+      </div>
+    </div>
+    <figure class="photo" style="margin:0">
+      <span class="tape" aria-hidden="true"></span>
+      <img src="images/hero.jpg" alt="יעל זלפה מחייכת, יושבת על רצפת הסטודיו בין ציורי דמויות וטושים" width="933" height="1400" fetchpriority="high">
+      <figcaption>יעל, בסטודיו. הציורים על הרצפה שלה.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- FACTS -->
+<div class="facts" aria-label="עובדות על הקורס">
+  <ul class="wrap">
+    <li><b>10</b><span>שיעורים חיים בזום</span></li>
+    <li><b>דף ועיפרון</b><span>וזהו. באמת.</span></li>
+    <li><b>הקלטות</b><span>של כל שיעור</span></li>
+    <li><b><bdi dir="ltr">14–20</bdi></b><span>לבנים ולבנות</span></li>
+  </ul>
+</div>
+
+<!-- PAIN -->
+<section class="pain">
+  <div class="wrap">
+    <h2 class="sec-title rv"><img src="images/t-mekirim.webp" alt="מכירים" width="900" height="235" loading="lazy"> את זה?</h2>
+    <ul class="thoughts">
+      <li class="thought rv">הציור הקודם יצא מדהים. את הבא? לא הצלחתי לשחזר.</li>
+      <li class="thought rv">העין השמאלית שוב יצאה גבוהה מהימנית. שוב. 🙃</li>
+      <li class="thought rv">מקדימה הפנים יוצאות לי סבבה. ביקשו מהצד? נאדה.</li>
+      <li class="thought rv">השיער יוצא כמו קסדה, והידיים הולכות לכיסים. כל פעם. 😅</li>
+      <li class="thought rv">מחקתי כל כך הרבה שהדף כמעט נקרע.</li>
+      <li class="thought rv">ראיתי עשרים סרטונים ביוטיוב. עדיין לא ברור לי מאיפה מתחילים.</li>
+    </ul>
+    <div class="pain-text rv">
+      <p>רוב מי שמגיע אליי כבר אוהב לצייר דמויות, ויש לו יד. מה שחסר זה שיטה. בלי פרופורציות ובלי תהליך מסודר, כל ציור חדש מתחיל בניחוש: איפה שמים את העיניים, כמה גדול הראש, למה הצוואר יצא של ג'ירפה 🦒. לפעמים זה יוצא. לפעמים ממש לא. ולכו תדעו למה.</p>
+      <p>בקורס הזה מפסיקים לנחש. לומדים פרופורציות, זוויות פנים ו<mark>תהליך קבוע</mark> שמלווה אתכם בכל דמות מחדש.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE ARE YOU STUCK (interactive) -->
+<section class="stuck" id="stuck">
+  <div class="wrap stuck-grid">
+    <div class="rv">
+      <h2>איפה הציור נתקע לכם?</h2>
+      <p style="color:var(--ink-2)">בחרו את מה שהכי מוכר, ואני אראה לכם איזה שיעור מטפל בזה.</p>
+      <div class="chips" role="group" aria-label="בחירת קושי">
+        <button class="chip" type="button" aria-pressed="false" data-k="face">הפנים יוצאות עקומות</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="angle">כל הדמויות באותה זווית</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="hair">השיער נראה כמו קסדה</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="hands">הידיים מתחבאות בכיסים</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="color">הצבעים יוצאים בוציים</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="all">יש סרטונים, אבל אין סדר</button>
+      </div>
+    </div>
+    <div class="answer rv" id="answer" aria-live="polite">
+      <h3>בחרו קושי מהרשימה 👆</h3>
+      <p class="hint">לכל אחד מהם יש בקורס שיעור משלו.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF: student work -->
+<section class="proof">
+  <div class="wrap proof-grid">
+    <div class="rv">
+      <h2 class="sec-title"><img src="images/t-tiru.webp" alt="תראו" width="900" height="353" loading="lazy"><span class="sr">עבודה של תלמידה מהקורס</span></h2>
+      <p class="said">או כמו שתלמידה שלי אמרה לי פעם:</p>
+      <blockquote class="quote-big">"לפני שבאתי אלייך לא ידעתי לצייר נחיר" 😂</blockquote>
+      <p class="today">והיום? תראו את העבודות של אותה התלמידה בדיוק.</p>
+      <p style="color:var(--ink-2)">וזה מה שאני שומעת כמעט מכל מי שמשווה בסוף הקורס בין הציור הראשון לאחרון:</p>
+      <ul class="finish-quotes">
+        <li>"אני לא מאמינה שאני ציירתי את זה"</li>
+        <li>"אני לא מאמינה כמה התקדמתי"</li>
+      </ul>
+    </div>
+    <figure class="photo rv" style="margin:0">
+      <span class="tape" aria-hidden="true"></span>
+      <img src="images/student-1.jpg" alt="ציור צבעוני בטושים של תלמידה מהקורס: נערה עם שיער ירוק ארוך, צמה ועיניים ירוקות, בסוודר אדום" width="1000" height="1117" loading="lazy">
+      <figcaption>הציור של אותה תלמידה. כולל נחיר 👃</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="voices">
+  <div class="wrap">
+    <h2 class="sec-title rv">מה <img src="images/t-omrim.webp" alt="אומרים" width="900" height="260" loading="lazy"> אחרי הקורס</h2>
+    <div class="chat-wrap">
+      <div class="chat rv" aria-label="הודעת וואטסאפ">
+        <div class="bubble">ערב טוב<time>22:08</time></div>
+        <div class="bubble">אני תליתי את הציורים וזה יצא נדיררררר<time>22:09</time></div>
+        <div class="bubble">כולם החמיאו לי הם היו בטוחים שידעתי הכל לבד<time>22:10</time></div>
+        <div class="bubble">מי מספר להם 😄😄😄<time>22:11</time></div>
+      </div>
+      <div class="chat rv" aria-label="הודעת וואטסאפ">
+        <div class="bubble">תודה רבה הכל בזכותך תמיד חלמתי יהיה לי ספריה כמו צירת ואת עזרת לי להגים את החלום אז תודה רבה לך<time>15:43</time></div>
+        <div class="bubble">🙏🙏🥰🥰<time>15:44</time></div>
+      </div>
+    </div>
+    <p class="src">הודעות שקיבלתי בוואטסאפ מהקורס הפרונטלי, מפורסמות באישור השולחים. השמות הוסתרו.</p>
+    <div class="after-voices rv"><p>גם אתם רוצים לצייר ככה?</p><a class="btn" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer">שמרו לי מקום ברשימה</a></div>
+  </div>
+</section>
+
+<!-- SYLLABUS -->
+<section class="syllabus" id="syllabus">
+  <div class="wrap">
+    <h2 class="sec-title rv">מה <img src="images/t-lomdim.webp" alt="לומדים" width="900" height="315" loading="lazy"> ב-10 השיעורים</h2>
+    <div class="syl-grid">
+      <ol class="lessons rv">
+        <li class="lesson" id="l1"><span class="n">01</span><div><h3>יסודות הציור</h3><p>קו, צורות פשוטות, ואיך מחזיקים עיפרון בלי לחנוק אותו. מתחילים מהבסיס, גם אם אתם מציירים כבר שנים.</p></div></li>
+        <li class="lesson" id="l2"><span class="n">02</span><div><h3>מבנה הפנים ופרופורציות</h3><p>איפה יושבות העיניים, כמה רחוק האף מהפה, ולמה המצח גדול ממה שחשבתם. מכאן מפסיקים לנחש.</p></div></li>
+        <li class="lesson" id="l3"><span class="n">03</span><div><h3>הבעות פנים</h3><p>גבה אחת זזה מילימטר, והדמות כבר נעלבת. לומדים איך כל חלק בפנים משנה את ההבעה.</p></div></li>
+        <li class="lesson" id="l4"><span class="n">04</span><div><h3>שיער ונפח</h3><p>פרידה רשמית משיער-קסדה. בונים שיער שזורם, עם נפח וברק.</p></div></li>
+        <li class="lesson" id="l5"><span class="n">05</span><div><h3>זוויות ראש</h3><p>חזית, פרופיל ו-¾. מבינים מה קורה לפנים כשהראש מסתובב, והדמויות שלכם סוף סוף מסתכלות לצדדים.</p></div></li>
+        <li class="lesson" id="l6"><span class="n">06</span><div><h3>ציור גוף</h3><p>הידיים יוצאות מהכיסים 😅 מציירים כפות ידיים ורגליים, ומחברים את כל החלקים לדמות אחת.</p></div></li>
+        <li class="lesson" id="l7"><span class="n">07</span><div><h3>אור וצל</h3><p>מאיפה מגיע האור, אילו סוגי תאורה יש, ואיך כמה הצללות הופכות ציור שטוח לציור עם עומק.</p></div></li>
+        <li class="lesson" id="l8"><span class="n">08</span><div><h3>קו, עט וסגנון אישי</h3><p>עובי קו, לחץ והצללות בעט. פה מתחילים לזהות איך נראה הקו שלכם, זה שמזהים מרחוק.</p></div></li>
+        <li class="lesson" id="l9"><span class="n">09</span><div><h3>צבע</h3><p>גוונים חמים וקרים, ואיך צובעים דמות בלי שהצבעים יצאו בוציים.</p></div></li>
+        <li class="lesson" id="l10"><span class="n">10</span><div><h3>עבודה אישית מסכמת</h3><p>דמות שלמה שלכם, מהסקיצה ועד הצבע. כל מה שלמדנו נכנס לדף אחד. (מומלץ לפנות מקום על הקיר.)</p></div></li>
+      </ol>
+      <aside class="syl-side rv">
+        <figure class="photo" style="margin:0">
+          <span class="tape" aria-hidden="true"></span>
+          <img src="images/sketchbook.jpg" alt="עמודים מהמחברת של יעל: פנים בגוונים סגולים, כחולים ואדומים" width="580" height="460" loading="lazy">
+          <figcaption>מהמחברת של יעל</figcaption>
+        </figure>
+        <p class="syl-note">סדר השיעורים עשוי להשתנות מעט לפי צורכי הקבוצה.</p>
+        <a class="btn" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer" style="margin-top:8px">שמרו לי מקום ברשימה</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="get">
+  <div class="wrap">
+    <h2 class="sec-title rv">מה <img src="images/t-mekablim.webp" alt="מקבלים" width="900" height="309" loading="lazy"> בקורס</h2>
+    <ul class="get-grid">
+      <li class="card c1 rv"><h3>10 שיעורים חיים בזום</h3><p>איתי, בזמן אמת. שואלים, מראים את הדף למצלמה ומציירים ביחד.</p></li>
+      <li class="card c2 rv"><h3>הקלטה של כל שיעור</h3><p>פספסתם? רוצים לראות שוב איך בונים את האף? 👃 ההקלטה מחכה לכם.</p></li>
+      <li class="card c3 rv"><h3>מענה אישי ממני</h3><p>לאורך כל שבועות הקורס שולחים לי ציור ושואלים. אני עונה על הציור שלכם, ספציפית.</p></li>
+      <li class="card c4 rv"><h3>קבוצת וואטסאפ של הקורס</h3><p>אנשים בדיוק כמוכם, שרוצים להשתפר בלי לוותר על הרמה. שואלים, משתפים ומפרגנים.</p></li>
+      <li class="card bonus rv"><span class="badge">בונוס</span><h3>מיני קורס צביעה בטושים</h3><p>למי שבא לו לקחת את הדמות גם לצבע. (אזהרה: ממכר 😅)</p></li>
+      <li class="card bonus rv"><span class="badge">בונוס</span><h3>חוברת הרגלים שמקדמים אמנים</h3><p>פתוחה רק למי שנרשם לקורס הזה.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- STANCE -->
+<section class="stance on-dark">
+<svg class="torn" viewBox="0 0 1440 22" preserveAspectRatio="none" aria-hidden="true"><path fill="#2a1a4f" d="M0 22V13l38-5 31 6 44-8 27 5 52-7 35 8 41-6 29 3 48-9 33 7 46-4 22 6 57-8 30 5 39-3 44 7 28-6 51 4 36-7 42 8 26-5 49 3 31-6 40 7 55-8 24 6 47-4 33 5 38-7 45 6 29-3 52 6 36-8 27 7V22z"/></svg>
+  <div class="wrap">
+    <h2 class="rv">רגע, ציור אמור להיות קשה?</h2>
+    <p class="intro rv">כן. קצת. 🙃 יש קושי ששווה להתאמץ עליו, ויש שק אבנים שסוחבים על הגב בלי שום צורך.</p>
+    <div class="stance-grid">
+      <div class="scard keep rv">
+        <h3>הקושי ששווה להתאמץ עליו</h3>
+        <ul><li>פרופורציות</li><li>אנטומיה</li><li>פרספקטיבה</li><li>אור וצל</li></ul>
+        <p>אין לי שום דבר נגד דובי עם פרחים בצבעי מים. אבל כשמפשטים את הציור עד שכמעט לא מרגישים אותו, מפספסים עולם ענק: חומרים, טכניקה, חוקים שלומדים רק כדי לשבור. שם כל הכיף האמיתי. אז בקורס לומדים את הטכניקה כמו שהיא, בלי להקליל.</p>
+      </div>
+      <div class="scard drop rv">
+        <h3>שק האבנים שאפשר להוריד</h3>
+        <ul><li>השוואה</li><li>פרפקציוניזם</li><li>"אין לי כישרון"</li><li>הפחד להראות ציור</li></ul>
+        <p>את כל זה סוחבים על הגב בלי שבאמת צריך. בקורס, ובחוברת ההרגלים, עובדים גם על זה, כדי שתוכלו לצייר ברמה שאתם רוצים בלי השק הזה.</p>
+      </div>
+    </div>
+    <p class="punch rv">ציור לא אמור להיות קל. אבל הוא גם לא קשה כמו שאתם חושבים.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap about-grid">
+    <figure class="photo rv" style="margin:0">
+      <span class="tape b" aria-hidden="true"></span>
+      <img src="images/studio.jpg" alt="יעל זלפה מציירת על טאבלט בשולחן העבודה שלה, ליד מדפי טושים" width="1400" height="933" loading="lazy">
+    </figure>
+    <div class="rv">
+      <h2>גם אני ניחשתי. הרבה. 😅</h2>
+      <p>פעם, כשציירתי דמויות, הכי עצבן אותי שאני צריכה לנחש לבד מה לעשות, ולא היה לי עם מי להתייעץ. מה שפתר לי את זה בסוף היה הלימוד של הפרופורציות וכללי העזר, שעזרו לי לדייק את התוצאה בכל ציור מחדש.</p>
+      <p>לפעמים נראה שלימוד פרופורציות מגביל אותנו, אבל דווקא הוא עוזר לנו לממש את היצירתיות שלנו. אלה קווי העזר שמאפשרים לנו לשחק בביטחון.</p>
+      <p>היום אני אמנית פנטזיה ומורה לציור דמויות. עד עכשיו לימדתי את הקורס הזה פרונטלית, בקבוצות קטנות בבני ברק, ועכשיו הוא עובר לזום, כדי שתוכלו להצטרף מכל מקום. ועם מי מתייעצים? איתי. 😉</p>
+      <p class="sign">יעל</p>
+      <p style="font-size:16px">אינסטגרם: <a href="https://instagram.com/itsyaelzilpa" rel="noopener">@itsyaelzilpa</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section class="fit">
+  <div class="wrap">
+    <h2 class="rv">למי זה מתאים</h2>
+    <ul class="personas">
+      <li class="persona rv"><h3>מציירים כבר שנים, לבד</h3><p>המחברת מלאה, היד קיימת. מה שחסר זה להבין למה הציור הקודם יצא טוב, ואיך עושים את זה שוב, בכוונה.</p></li>
+      <li class="persona rv"><h3>מתחילים מאפס</h3><p>שיעור 1 מתחיל מקו וצורות פשוטות, וכל שיעור נבנה על הקודם. דף, עיפרון, וזהו.</p></li>
+      <li class="persona rv"><h3>מעתיקים מפינטרסט</h3><p>עם רפרנס זה יוצא, ובלי רפרנס הכול מתפרק? פה לומדים לבנות דמות מהראש.</p></li>
+    </ul>
+    <div class="talent rv">
+      <p><strong>ואם אתם קוראים את זה וחושבים שזה מיועד לאנשים עם יותר כישרון מכם, זה נועד בדיוק בשבילכם.</strong></p>
+      <p>אל תתנו למחשבה שאתם לא מספיק טובים לעצור אתכם מלצייר ברמה שאתם חולמים עליה. בתור תחביב, בתור משהו שתרצו לעשות בעתיד, או סתם כי בא לכם. בכל מקרה, אל תעצרו את עצמכם. 💜</p>
+    </div>
+    <p class="fit-foot">הקורס מיועד לבנים ולבנות בגילאי <bdi dir="ltr">14–20</bdi>. מחפשים נוף, טבע דומם או לוגואים? הקורס הזה כולו דמויות 🤷</p>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="offer on-dark" id="join">
+  <div class="wrap offer-grid">
+    <div class="rv">
+      <h2>למה להיכנס לקבוצה עכשיו</h2>
+      <ol class="perks">
+        <li><div><b>המחיר מגיע אליכם קודם</b><span>אני מפרסמת אותו קודם בקבוצה, ורק אחר כך בכל מקום אחר.</span></div></li>
+        <li><div><b>שומעים ראשונים על ההרשמה</b><span>ההודעה על הפתיחה מגיעה אליכם לפני כולם.</span></div></li>
+        <li><div><b>בלי התחייבות</b><span>הקבוצה חינמית ושקטה, ורק אני כותבת בה. לא מתאים? יוצאים בלחיצה. 💛</span></div></li>
+      </ol>
+    </div>
+    <div class="date-card rv">
+      <span class="stamp" aria-hidden="true">חינם ·<br>בלי<br>התחייבות</span>
+      <div>פתיחת ההרשמה המשוערת</div>
+      <div class="d">22.1</div>
+      <p>נכנסים עכשיו, ומקבלים את המחיר לפני כולם.</p>
+      <a class="btn btn-xl" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer">שמרו לי מקום ברשימה</a>
+      <div class="micro">מצטרפים לקבוצת הוואטסאפ · לוקח 5 שניות</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap" style="max-width:860px">
+    <h2 class="rv">שאלות לפני שנכנסים</h2>
+    <details><summary>אין לי זמן. זה באמת בשבילי?</summary><p>שאלה הוגנת. כל שיעור מוקלט, אז אם יש מבחן, חוג או חתונה של בת דודה, רואים אותו אחר כך, מתי שנוח לכם. בין שיעור לשיעור לא צריך לפנות ערב שלם: כמה דקות של תרגול כמעט כל יום יקדמו אתכם יותר מכמה שעות פעם בחודש, ובשביל זה בדיוק יש בקורס את חוברת ההרגלים. ותכל'ס? אתם כבר מבלים זמן מול הדף, במחיקות ובניסיונות. ההבדל הוא שעכשיו כל ניסיון מקדם אתכם.</p></details>
+    <details><summary>מה אם אין לי מספיק כישרון?</summary><p>אם אתם אוהבים לצייר דמויות, יש לכם את מה שצריך כדי להתחיל. את הטכניקה לומדים פה, שיעור אחרי שיעור. ומה שאני שומעת בסוף כמעט מכולם זה "אני לא מאמינה שאני ציירתי את זה".</p></details>
+    <details><summary>איך הקורס עובד?</summary><p>10 שיעורים חיים בזום, איתי. כל שיעור מוקלט ונשאר אצלכם. לאורך כל שבועות הקורס יש קבוצת וואטסאפ לשאלות ולשיתוף, ואפשר לשלוח לי ציורים ולהתייעץ איתי אישית.</p></details>
+    <details><summary>מה צריך כדי להשתתף?</summary><p>דף ועיפרון. באמת. (את הטושים תרצו אחר כך, בשביל מיני קורס הצביעה. אבל זה כבר בונוס 😉)</p></details>
+    <details><summary>כמה זה עולה?</summary><p>המחיר נחשף קודם בקבוצת ההמתנה, לפני שאני מפרסמת אותו בכל מקום אחר.</p></details>
+    <details><summary>הכניסה לקבוצה מחייבת לשלם?</summary><p>לא. רשימת ההמתנה היא קבוצת וואטסאפ שקטה, רק לעדכונים ממני. כשההרשמה לקורס נפתחת, מקבלים בקבוצה את המחיר ומחליטים אם להצטרף.</p></details>
+    <details><summary>מתחת לגיל 18. אפשר להצטרף?</summary><p>בטח. רק תספרו להורים לפני שאתם נכנסים לקבוצה. כשההרשמה לקורס נפתחת, את התשלום עושה הורה.</p></details>
+    <details><summary>מי יראה את מספר הטלפון שלי?</summary><p>הקבוצה מיועדת לעדכונים בלבד, ורק אני כותבת בה. אפשר לצאת ממנה בכל רגע.</p></details>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final on-dark">
+<svg class="torn" viewBox="0 0 1440 22" preserveAspectRatio="none" aria-hidden="true"><path fill="#2a1a4f" d="M0 22V13l38-5 31 6 44-8 27 5 52-7 35 8 41-6 29 3 48-9 33 7 46-4 22 6 57-8 30 5 39-3 44 7 28-6 51 4 36-7 42 8 26-5 49 3 31-6 40 7 55-8 24 6 47-4 33 5 38-7 45 6 29-3 52 6 36-8 27 7V22z"/></svg>
+  <div class="wrap">
+    <h2 class="rv"><img src="images/t-mitztarfim.webp" alt="מצטרפים" width="900" height="199" loading="lazy"><span class="sr">לרשימת ההמתנה</span></h2>
+    <p class="sub">עוד שנה של דמויות שמסתכלות רק קדימה? 🙃 נכנסים לקבוצה, שומעים ראשונים על ההרשמה ומקבלים את המחיר לפני כולם.</p>
+    <div class="cta-row">
+      <a class="btn btn-xl" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer">שמרו לי מקום ברשימה</a>
+      <div class="micro">חינם · בלי התחייבות · מצטרפים לקבוצת הוואטסאפ</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  יעל זלפה · אמנית ומורה לציור דמויות · <a href="https://instagram.com/itsyaelzilpa" rel="noopener">@itsyaelzilpa</a><br>
+  <a href="#">הצהרת נגישות</a> · <a href="#">מדיניות פרטיות</a>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true"><a class="btn" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer" tabindex="-1">שמרו לי מקום ברשימה</a></div>
+
+<a class="wa" href="https://wa.me/972587581910" target="_blank" rel="noopener" aria-label="לשאול את יעל בוואטסאפ">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>
+</a>
+
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popTitle">
+  <div class="pop-box">
+    <button class="pop-x" id="popX" aria-label="סגירה">×</button>
+    <h3 id="popTitle">רגע, לפני שאתם הולכים 👋</h3>
+    <p style="color:var(--ink-2)">המחיר מגיע קודם לקבוצת ההמתנה. בא לכם להיות שם?</p>
+    <a class="btn" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer">כן, תכניסי אותי לקבוצה</a>
+    <button class="pop-no" id="popNo">לא עכשיו</button>
+  </div>
+</div>
+
+<script>
+// "Where are you stuck?" selector -> highlights matching lessons
+(function(){
+  var data={
+    face:{l:[2,3],t:'פנים שיוצאות עקומות',p:'בשיעור 2 בונים פנים לפי פרופורציות, ומגלים איפה כל חלק באמת יושב. בשיעור 3 מוסיפים הבעות, בלי שהפנים יתפרקו.'},
+    angle:{l:[5],t:'כל הדמויות באותה זווית',p:'שיעור 5 כולו זוויות ראש: חזית, פרופיל ו-¾. מבינים מה קורה לפנים כשהראש מסתובב, והדמויות שלכם מתחילות להסתכל לצדדים.'},
+    hair:{l:[4],t:'שיער שנראה כמו קסדה',p:'בשיעור 4 נפרדים משיער-קסדה. בונים שיער שזורם, עם נפח וברק.'},
+    hands:{l:[6],t:'ידיים שמתחבאות בכיסים',p:'בשיעור 6 הידיים יוצאות מהכיסים 😅 מציירים כפות ידיים ורגליים, ומחברים הכול לדמות אחת.'},
+    color:{l:[7,9],t:'צבעים שיוצאים בוציים',p:'בשיעור 7 לומדים אור וצל, ובשיעור 9 צבע: גוונים חמים וקרים, ואיך צובעים בלי שזה יצא בוצי.'},
+    all:{l:[1,10],t:'יש סרטונים, אבל אין סדר',p:'10 שיעורים בסדר קבוע, וכל אחד נבנה על הקודם. מתחילים מקו בשיעור 1, ומסיימים בשיעור 10 עם דמות שלמה שלכם.'}
+  };
+  var chips=document.querySelectorAll('.chip'), ans=document.getElementById('answer');
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false')}); c.setAttribute('aria-pressed','true');
+    var d=data[c.dataset.k];
+    document.querySelectorAll('.lesson').forEach(function(li){li.classList.remove('hit')});
+    d.l.forEach(function(n){document.getElementById('l'+n).classList.add('hit')});
+    var tags=d.l.map(function(n,i){return '<span class="lesson-tag" style="animation-delay:'+(i*80)+'ms">שיעור '+n+'</span>'}).join('');
+    var html=tags+'<h3>'+d.t+'</h3><p>'+d.p+'</p><a href="#l'+d.l[0]+'">לראות בסילבוס ↓</a><a class="go" href="https://chat.whatsapp.com/GRYAyBbeqKx3UkQ93L65xT" target="_blank" rel="noopener noreferrer">לשמור מקום ברשימה ←</a>';
+    ans.classList.add('out');
+    setTimeout(function(){ans.innerHTML=html;ans.classList.remove('out','swap');void ans.offsetWidth;ans.classList.add('swap');},150);
+  });});
+})();
+// Reveal on scroll
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+// Sticky CTA + WhatsApp visibility
+(function(){
+  var sticky=document.getElementById('sticky'), hero=document.querySelector('.hero'), fin=document.querySelector('.final'), join=document.getElementById('join');
+  var heroOut=false, finIn=false, joinIn=false;
+  function upd(){var s=heroOut&&!finIn&&!joinIn;sticky.classList.toggle('show',s);sticky.setAttribute('aria-hidden',String(!s));sticky.querySelector('a').tabIndex=s?0:-1;document.body.classList.toggle('scrolled',heroOut);}
+  new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting;upd();}).observe(hero);
+  new IntersectionObserver(function(e){finIn=e[0].isIntersecting;upd();}).observe(fin);
+  new IntersectionObserver(function(e){joinIn=e[0].isIntersecting;upd();}).observe(join);
+})();
+// Exit-intent popup: desktop only, once per session, dismissal remembered 7 days
+(function(){
+  var pop=document.getElementById('pop'), last=null;
+  try{var d=localStorage.getItem('popDismissed'); if(d && Date.now()-d<7*864e5) return; if(sessionStorage.getItem('popShown')) return;}catch(e){}
+  function open(){ if(pop.classList.contains('open'))return; last=document.activeElement; pop.classList.add('open'); try{sessionStorage.setItem('popShown','1')}catch(e){} document.getElementById('popX').focus(); }
+  function close(){ pop.classList.remove('open'); try{localStorage.setItem('popDismissed',Date.now())}catch(e){} if(last)last.focus(); }
+  if(window.matchMedia('(pointer:fine)').matches){
+    document.addEventListener('mouseout',function(e){ if(!e.relatedTarget && e.clientY<=0 && window.scrollY>400) open(); });
+  }
+  document.getElementById('popX').onclick=close; document.getElementById('popNo').onclick=close;
+  pop.addEventListener('click',function(e){ if(e.target===pop) close(); });
+  document.addEventListener('keydown',function(e){
+    if(!pop.classList.contains('open'))return;
+    if(e.key==='Escape') close();
+    if(e.key==='Tab'){var f=pop.querySelectorAll('button,a'),a=f[0],z=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()} else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+  });
+})();
+// ================= MOTION LAYER =================
+(function(){
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var WA='WA_GROUP';
+
+  // stagger siblings that reveal together (90ms apart, capped at 600ms)
+  document.querySelectorAll('.rv').forEach(function(el){
+    var sib=[].filter.call(el.parentElement.children,function(c){return c.classList.contains('rv')});
+    var i=sib.indexOf(el); if(sib.length>2&&i>0) el.style.transitionDelay=Math.min(i*90,600)+'ms';
+  });
+
+  // CTA arrows
+  document.querySelectorAll('.btn').forEach(function(b){var s=document.createElement('span');s.className='arr';s.setAttribute('aria-hidden','true');s.textContent='←';b.appendChild(s);});
+
+  // scroll progress
+  var bar=document.querySelector('.progress'), tick=false;
+  function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')';tick=false;}
+  if(bar&&!RM){addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},{passive:true});prog();}
+
+  // ransom words: settle after entrance, wiggle on hover (or once on tap)
+  var ransoms=document.querySelectorAll('.title img,.sec-title img,.final h2 img');
+  ransoms.forEach(function(r){
+    r.classList.add('ransom');
+    var anim=r.closest('.title')||r.closest('.final');
+    if(!anim) r.classList.add('settled');
+    r.addEventListener('animationend',function(e){
+      if(e.animationName==='float') r.classList.add('settled');
+      if(e.animationName==='wig') r.classList.remove('wig');
+    });
+    function wig(){if(RM||!r.classList.contains('settled'))return;r.classList.remove('wig');void r.offsetWidth;r.classList.add('wig');}
+    if(window.matchMedia('(pointer:fine)').matches) r.addEventListener('mouseenter',wig); else r.addEventListener('click',wig);
+  });
+
+  // chips: fixed tilt + one attention pulse
+  var tilts=[-1.2,.9,-.5,1.3,-1,.6];
+  var chips=document.querySelectorAll('.chip'), clicked=false;
+  chips.forEach(function(c,i){c.style.rotate=tilts[i%tilts.length]+'deg';c.addEventListener('click',function(){clicked=true});});
+  var stuck=document.getElementById('stuck');
+  if(stuck&&!RM){var pio=new IntersectionObserver(function(es){if(es[0].intersectionRatio>=.6){pio.disconnect();setTimeout(function(){if(!clicked&&chips[0])chips[0].classList.add('pulse')},2500);}},{threshold:[.6]});pio.observe(stuck);}
+
+  // syllabus pencil line
+  var list=document.querySelector('.lessons');
+  if(list&&!RM){
+    var p=document.createElement('span');p.className='pencil';p.setAttribute('aria-hidden','true');p.innerHTML='<b></b><i></i>';list.appendChild(p);
+    var line=p.querySelector('b'),tip=p.querySelector('i'),rows=list.querySelectorAll('.lesson'),t2=false;
+    function pen(){var r=list.getBoundingClientRect();var k=Math.max(0,Math.min(1,(innerHeight*.6-r.top)/r.height));
+      line.style.transform='scaleY('+k+')';tip.style.transform='translateY('+(k*r.height-6)+'px)';
+      rows.forEach(function(row){if(row.offsetTop+24<=k*r.height)row.classList.add('done')});t2=false;}
+    addEventListener('scroll',function(){if(!t2){t2=true;requestAnimationFrame(pen)}},{passive:true});pen();
+  } else if(list){list.querySelectorAll('.lesson').forEach(function(r){r.classList.add('done')});}
+
+  // chats: messages arrive like a real chat
+  var chatWrap=document.querySelector('.chat-wrap');
+  if(chatWrap&&!RM){
+    var chats=chatWrap.querySelectorAll('.chat');
+    chats.forEach(function(c){c.style.minHeight=c.offsetHeight+'px';c.querySelectorAll('.bubble').forEach(function(b){b.classList.add('hide')});});
+    function play(c,done){var bs=[].slice.call(c.querySelectorAll('.bubble'));(function next(){var b=bs.shift();if(!b){done&&done();return;}
+      var ty=document.createElement('div');ty.className='bubble typing';ty.setAttribute('aria-hidden','true');ty.innerHTML='<span></span><span></span><span></span>';
+      c.insertBefore(ty,b);setTimeout(function(){ty.remove();b.classList.remove('hide');b.classList.add('pop');setTimeout(next,220);},380);})();}
+    var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();play(chats[0],function(){if(chats[1])play(chats[1])});}},{threshold:.35});
+    cio.observe(chatWrap);
+  }
+
+  // date flip tiles
+  var d=document.querySelector('.date-card .d');
+  if(d){var txt=d.textContent.trim();d.setAttribute('aria-label',txt);d.setAttribute('dir','ltr');d.setAttribute('role','text');
+    d.innerHTML=txt.split('').map(function(ch,i){return '<span class="tile" aria-hidden="true" style="--i:'+i+'">'+ch+'</span>'}).join('');}
+
+  // FAQ: smooth accordion, one open at a time
+  var items=document.querySelectorAll('.faq details');
+  items.forEach(function(dt){
+    var p=dt.querySelector('p');var w=document.createElement('div');w.className='ans';var inner=document.createElement('div');p.parentNode.insertBefore(w,p);inner.appendChild(p);w.appendChild(inner);
+    dt.querySelector('summary').addEventListener('click',function(e){e.preventDefault();
+      if(dt.classList.contains('show')){close(dt);}else{items.forEach(function(o){if(o!==dt&&o.classList.contains('show'))close(o)});dt.open=true;requestAnimationFrame(function(){requestAnimationFrame(function(){dt.classList.add('show')})});}
+    });
+  });
+  function close(dt){dt.classList.remove('show');setTimeout(function(){if(!dt.classList.contains('show'))dt.open=false},RM?0:300);}
+})();
+</script>
+</body>
+</html>
